@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Beauty - متجر التجميل</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Your Beauty</h1>
+    <button id="cart-btn">🛒 السلة (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main>
+    <input type="text" id="search" placeholder="ابحثي عن منتج...">
+    <div id="products" class="products"></div>
+  </main>
+
+  <aside id="cart" class="hidden">
+    <h2>السلة</h2>
+    <div id="cart-items"></div>
+    <p>المجموع: <span id="cart-total">0</span> أوقية</p>
+    <button id="checkout-btn">إتمام الشراء</button>
+    <button id="clear-cart">تفريغ السلة</button>
+    <button id="close-cart">❌</button>
+  </aside>
+
+  <div id="checkout" class="hidden">
+    <h2>إتمام الشراء</h2>
+    <form id="checkout-form">
+      <label>الاسم: <input type="text" name="name" required></label>
+      <label>الهاتف: <input type="tel" name="phone" required></label>
+      <label>العنوان: <textarea name="address" required></textarea></label>
+      <button type="submit">تأكيد الطلب</button>
+      <button type="button" id="cancel-checkout">إلغاء</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>© <span id="year"></span> Your Beauty</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
